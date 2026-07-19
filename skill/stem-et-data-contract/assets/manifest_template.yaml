@@ -1,0 +1,21 @@
+sample_id: "sampleA"
+support_type: "SBA-15"          # MCM-41 | SBA-15 | zeolite | mesoporous_carbon | other
+metal: "Pt"                     # none | Pt | Pd | Au | Ru | ...
+pore_scale_nm: 6
+pixel_size_nm: null
+voltage_kV: 300
+detector: "HAADF"
+detector_angles: ""
+tilt_range_deg: [-70, 70]
+tilt_step_deg: 2
+dose_per_frame: null
+dose_units: "e-/A^2"
+total_dose: null
+isolation_level: "isolated"     # isolated | agglomerate | unknown
+has_orthogonal_scan_pair: false
+fiducials: "none"               # none | gold | other
+angles_source: "nominal"        # nominal | encoder
+pre_zero_tilt_image: ""
+post_zero_tilt_image: ""
+shrinkage_pct: null
+notes: ""
